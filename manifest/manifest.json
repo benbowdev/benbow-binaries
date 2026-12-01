@@ -1,6 +1,6 @@
 {
-  "serial": 2026113000,
-  "expires": "2026-12-14T16:55:23Z",
+  "serial": 2026120100,
+  "expires": "2026-12-15T23:52:54Z",
   "artifacts": [
     {
       "component": "php",
@@ -759,6 +759,38 @@
       "sha256": "f6d58eeec91ad1ec5fd1f7e4a587303772929b2625be5d24068033851c36ff55",
       "files": [
         "cloudflared"
+      ]
+    },
+    {
+      "component": "mailpit",
+      "version": "1.34.1",
+      "arch": "amd64",
+      "url": "https://github.com/axllent/mailpit/releases/download/v1.34.1/mailpit-darwin-amd64.tar.gz",
+      "sha256": "85521713bd38f73c6fce2ffdfd756df1644f6e6e294334aa944d485e76c45d56",
+      "files": [
+        "mailpit"
+      ]
+    },
+    {
+      "component": "mailpit",
+      "version": "1.34.1",
+      "arch": "arm64",
+      "url": "https://github.com/axllent/mailpit/releases/download/v1.34.1/mailpit-darwin-arm64.tar.gz",
+      "sha256": "78d38a3a625d52133cc1542fda6f2936eae9e27b21996b89ca777a85d906144e",
+      "files": [
+        "mailpit"
+      ]
+    },
+    {
+      "component": "wpcli",
+      "version": "3.0.1",
+      "arch": "all",
+      "format": "file",
+      "url": "https://github.com/wp-cli/wp-cli/releases/download/v3.0.1/wp-cli-3.0.1.phar",
+      "sha256": "9fa301a5a49818abc77f5a0c70656978487cefc53150c1abc3ac2562d733a161",
+      "sha512": "1483f4d6e463633adf961044b8dee3d231e74a5b44351cc37705ae42d48314262bd8f026218347211fab8b515d270f678d9665b97359de90c050403c70b6b66d",
+      "files": [
+        "wp-cli.phar"
       ]
     }
   ]
