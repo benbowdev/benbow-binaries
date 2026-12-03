@@ -1,6 +1,6 @@
 {
-  "serial": 2026120100,
-  "expires": "2026-12-15T23:52:54Z",
+  "serial": 2026120300,
+  "expires": "2026-12-17T05:00:25Z",
   "artifacts": [
     {
       "component": "php",
@@ -791,6 +791,17 @@
       "sha512": "1483f4d6e463633adf961044b8dee3d231e74a5b44351cc37705ae42d48314262bd8f026218347211fab8b515d270f678d9665b97359de90c050403c70b6b66d",
       "files": [
         "wp-cli.phar"
+      ]
+    },
+    {
+      "component": "cabundle",
+      "version": "2026-12-03",
+      "arch": "all",
+      "format": "file",
+      "url": "https://curl.se/ca/cacert-2026-12-03.pem",
+      "sha256": "e356a5219f234da64b8589947e3a6f1ed9fc0906358c8d354d804bf3c0ff2f12",
+      "files": [
+        "cacert.pem"
       ]
     }
   ]
