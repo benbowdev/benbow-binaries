@@ -1,6 +1,6 @@
 {
-  "serial": 2026120300,
-  "expires": "2026-12-17T05:00:25Z",
+  "serial": 2026120400,
+  "expires": "2026-12-18T05:57:12Z",
   "artifacts": [
     {
       "component": "php",
@@ -802,6 +802,26 @@
       "sha256": "e356a5219f234da64b8589947e3a6f1ed9fc0906358c8d354d804bf3c0ff2f12",
       "files": [
         "cacert.pem"
+      ]
+    },
+    {
+      "component": "cloudflared",
+      "version": "2026.12.0",
+      "arch": "arm64",
+      "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.0/cloudflared-darwin-arm64.tgz",
+      "sha256": "898c3fbb9660b56c1badc03e9cb978e9c503c206dc9ce611126da681de726d60",
+      "files": [
+        "cloudflared"
+      ]
+    },
+    {
+      "component": "cloudflared",
+      "version": "2026.12.0",
+      "arch": "amd64",
+      "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.0/cloudflared-darwin-amd64.tgz",
+      "sha256": "09d1bf18ac1659e14d008e4111be2e312b0227173ace39f96219c8e1fa3bf5a7",
+      "files": [
+        "cloudflared"
       ]
     }
   ]
