@@ -1,6 +1,6 @@
 {
-  "serial": 2026120500,
-  "expires": "2026-12-19T14:21:54Z",
+  "serial": 2026120900,
+  "expires": "2026-12-23T18:57:29Z",
   "artifacts": [
     {
       "component": "php",
@@ -844,6 +844,35 @@
       "sha256": "ce483970a327d069b1e07e979b1e5fe201f5ba831a6f133b16edb8e404fc8ee3",
       "files": [
         "adminer.php"
+      ]
+    },
+    {
+      "component": "wordpress",
+      "version": "7.2",
+      "arch": "all",
+      "url": "https://wordpress.org/wordpress-7.2.tar.gz",
+      "sha256": "acacf7a3a824549863e0815ad0f6b2733af8e57483957d44144bf1ba0fa8fc40",
+      "strip": "wordpress",
+      "files": [
+        "index.php",
+        "license.txt",
+        "readme.html",
+        "wp-activate.php",
+        "wp-blog-header.php",
+        "wp-comments-post.php",
+        "wp-config-sample.php",
+        "wp-cron.php",
+        "wp-links-opml.php",
+        "wp-load.php",
+        "wp-login.php",
+        "wp-mail.php",
+        "wp-settings.php",
+        "wp-signup.php",
+        "wp-trackback.php",
+        "xmlrpc.php",
+        "wp-admin/",
+        "wp-content/",
+        "wp-includes/"
       ]
     }
   ]
