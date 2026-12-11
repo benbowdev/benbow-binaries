@@ -1,6 +1,6 @@
 {
-  "serial": 2026120900,
-  "expires": "2026-12-23T18:57:29Z",
+  "serial": 2026121100,
+  "expires": "2026-12-25T21:57:44Z",
   "artifacts": [
     {
       "component": "php",
@@ -873,6 +873,26 @@
         "wp-admin/",
         "wp-content/",
         "wp-includes/"
+      ]
+    },
+    {
+      "component": "mailpit",
+      "version": "1.35.0",
+      "arch": "arm64",
+      "url": "https://github.com/axllent/mailpit/releases/download/v1.35.0/mailpit-darwin-arm64.tar.gz",
+      "sha256": "fe06e41ba3d4d91687377236a05c3d11adc2736c7576d52fb0debcc9dedc1b76",
+      "files": [
+        "mailpit"
+      ]
+    },
+    {
+      "component": "mailpit",
+      "version": "1.35.0",
+      "arch": "amd64",
+      "url": "https://github.com/axllent/mailpit/releases/download/v1.35.0/mailpit-darwin-amd64.tar.gz",
+      "sha256": "a0d94ea13e8aefa3981dfd3a73fbdb49891d9b43e4e40b42b610b96a91ad8509",
+      "files": [
+        "mailpit"
       ]
     }
   ]
