@@ -1,6 +1,6 @@
 {
-  "serial": 2026121700,
-  "expires": "2026-12-31T11:40:31Z",
+  "serial": 2026121800,
+  "expires": "2027-01-01T11:17:46Z",
   "artifacts": [
     {
       "component": "php",
@@ -933,6 +933,48 @@
       "sha256": "647e4c9fdad530636928e855c40a8d612c54d3901e3082382589a459204d30b4",
       "files": [
         "cloudflared"
+      ]
+    },
+    {
+      "component": "cloudflared",
+      "version": "2026.12.2",
+      "arch": "amd64",
+      "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.2/cloudflared-darwin-amd64.tgz",
+      "sha256": "f64432dc7b116f78f70853900cc2bb2fd8bc2d9b38acd704b23dcdce2cacfa97",
+      "files": [
+        "cloudflared"
+      ]
+    },
+    {
+      "component": "cloudflared",
+      "version": "2026.12.2",
+      "arch": "arm64",
+      "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.2/cloudflared-darwin-arm64.tgz",
+      "sha256": "9a01239dc2fbdb1af4b7ea7230db612069ae2e6a2ca4466ee70e18b04b7156e3",
+      "files": [
+        "cloudflared"
+      ]
+    },
+    {
+      "component": "adminer",
+      "version": "6.3.3",
+      "arch": "all",
+      "format": "file",
+      "url": "https://github.com/vrana/adminer/releases/download/v6.3.3/adminer-6.3.3-mysql.php",
+      "sha256": "e1f7acd2e36e8d3277f65738f890a4098a363814f58b930f73a62426b48f945b",
+      "files": [
+        "adminer.php"
+      ]
+    },
+    {
+      "component": "adminer-full",
+      "version": "6.3.3",
+      "arch": "all",
+      "format": "file",
+      "url": "https://github.com/vrana/adminer/releases/download/v6.3.3/adminer-6.3.3.php",
+      "sha256": "3ee6992bb46e04472c8f1d6e9282791a753b9db5c01182145fc763720795b24b",
+      "files": [
+        "adminer.php"
       ]
     }
   ]
