@@ -1,6 +1,6 @@
 {
-  "serial": 2026121800,
-  "expires": "2027-01-01T11:17:46Z",
+  "serial": 2026122500,
+  "expires": "2027-01-08T12:12:54Z",
   "artifacts": [
     {
       "component": "php",
@@ -973,6 +973,28 @@
       "format": "file",
       "url": "https://github.com/vrana/adminer/releases/download/v6.3.3/adminer-6.3.3.php",
       "sha256": "3ee6992bb46e04472c8f1d6e9282791a753b9db5c01182145fc763720795b24b",
+      "files": [
+        "adminer.php"
+      ]
+    },
+    {
+      "component": "adminer",
+      "version": "6.3.4",
+      "arch": "all",
+      "format": "file",
+      "url": "https://github.com/vrana/adminer/releases/download/v6.3.4/adminer-6.3.4-mysql.php",
+      "sha256": "381360f0f04268ef271cd8a1c4f8e709c689e875381e3b94512a1bdd6d44daa2",
+      "files": [
+        "adminer.php"
+      ]
+    },
+    {
+      "component": "adminer-full",
+      "version": "6.3.4",
+      "arch": "all",
+      "format": "file",
+      "url": "https://github.com/vrana/adminer/releases/download/v6.3.4/adminer-6.3.4.php",
+      "sha256": "97c850d110c9b3207ccdea5f83c6314f2e4faacff2607e9d9d143ac89a826b70",
       "files": [
         "adminer.php"
       ]
