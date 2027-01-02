@@ -1,6 +1,6 @@
 {
-  "serial": 2027010100,
-  "expires": "2027-01-15T13:39:41Z",
+  "serial": 2027010200,
+  "expires": "2027-01-16T12:13:39Z",
   "artifacts": [
     {
       "component": "php",
@@ -995,6 +995,48 @@
       "format": "file",
       "url": "https://github.com/vrana/adminer/releases/download/v6.3.4/adminer-6.3.4.php",
       "sha256": "97c850d110c9b3207ccdea5f83c6314f2e4faacff2607e9d9d143ac89a826b70",
+      "files": [
+        "adminer.php"
+      ]
+    },
+    {
+      "component": "mailpit",
+      "version": "1.35.2",
+      "arch": "arm64",
+      "url": "https://github.com/axllent/mailpit/releases/download/v1.35.2/mailpit-darwin-arm64.tar.gz",
+      "sha256": "e4dc4c6d85249ac3f7dd553c96133fbc4e1bc93ca049539230f0b108df2e774c",
+      "files": [
+        "mailpit"
+      ]
+    },
+    {
+      "component": "mailpit",
+      "version": "1.35.2",
+      "arch": "amd64",
+      "url": "https://github.com/axllent/mailpit/releases/download/v1.35.2/mailpit-darwin-amd64.tar.gz",
+      "sha256": "db3293988562e60bccc6e069ec9bce6c9635b4e5e7e61be5746992e8dec56494",
+      "files": [
+        "mailpit"
+      ]
+    },
+    {
+      "component": "adminer",
+      "version": "6.3.5",
+      "arch": "all",
+      "format": "file",
+      "url": "https://github.com/vrana/adminer/releases/download/v6.3.5/adminer-6.3.5-mysql.php",
+      "sha256": "9242461616c11a0c20a0031e0114a2f778050cbfd6e3ea2033295b05ccf63d3e",
+      "files": [
+        "adminer.php"
+      ]
+    },
+    {
+      "component": "adminer-full",
+      "version": "6.3.5",
+      "arch": "all",
+      "format": "file",
+      "url": "https://github.com/vrana/adminer/releases/download/v6.3.5/adminer-6.3.5.php",
+      "sha256": "710e579396c4e4009d095669200bfca1af4dac242fe9e754fa23dbca5bbc9480",
       "files": [
         "adminer.php"
       ]
